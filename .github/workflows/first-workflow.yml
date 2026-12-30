@@ -8,4 +8,6 @@ jobs:
         run: echo "Hello This is my first workflow"
       - name: Second step
         run: echo "Getting started"
+      - name: fail job intentionally
+        run: exit 1
       
