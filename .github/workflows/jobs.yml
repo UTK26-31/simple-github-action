@@ -1,7 +1,8 @@
 name: Jobs test
 on: 
   workflow_run:
-    workflows: [First 
+    workflows: [First workflow]
+    types: completed
 jobs:
   validate-html:
     runs-on: ubuntu-latest
