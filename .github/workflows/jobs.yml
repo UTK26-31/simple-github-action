@@ -1,5 +1,7 @@
 name: Jobs test
-on: workflow_dispatch
+on: 
+  workflow_run:
+    workflows: [First 
 jobs:
   validate-html:
     runs-on: ubuntu-latest
